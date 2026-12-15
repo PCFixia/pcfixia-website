@@ -41,3 +41,12 @@ Replace `YOUR-USERNAME` with the exact GitHub username. Do not enter these examp
 ## Hosting notes
 
 GitHub Pages is a public static website host. GitHub may process visitor IP addresses and web request/security logs under its own privacy statement. That website-hosting activity is separate from PCFixia's local desktop app behavior. See https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site and https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement.
+
+
+## Download section maintenance
+
+The homepage includes a Downloads section with inactive status labels for Windows and Linux. These are informational placeholders, not download links.
+
+- When the Microsoft Store listing is public and its product URL is confirmed, replace the Windows placeholder in `index.html` with a normal link to that exact Store listing.
+- Keep Linux marked as coming soon until Linux builds have been produced, installed and tested. Then replace the Linux placeholder with links to the actual published release assets and add installation instructions. Do not link to guessed filenames or unpublished packages.
+- If Linux packages are hosted on GitHub Releases, link directly to the corresponding release or verified assets.
