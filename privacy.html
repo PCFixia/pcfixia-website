@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Privacy policy for the PCFixia desktop application.">
+  <title>PCFixia Privacy Policy</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">PC<span>Fixia</span></a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></div></header>
+<main class="wrap">
+  <h1>PCFixia Privacy Policy</h1>
+  <p class="meta">Effective date: December 14, 2026 · Applies to the PCFixia desktop application.</p>
+  <p class="lead">PCFixia is designed to keep diagnostic information, AI prompts and generated drafts on the device where the app is running. The application does not include an operator-run analytics or advertising service, and it does not automatically upload diagnostic reports, AI prompts, generated drafts or local logs to the developer.</p>
+  <div class="placeholder"><strong>Before publishing:</strong> Replace the contact placeholder near the end of this policy with a monitored public email address or a public support/privacy-request page. Do not submit this page to Microsoft while the placeholder remains.</div>
+
+  <div class="toc"><strong>On this page</strong><ul><li><a href="#information">Information PCFixia accesses and stores</a></li><li><a href="#local-ai">Local AI and model download</a></li><li><a href="#sharing">When information leaves your device</a></li><li><a href="#retention">Storage, retention and deletion</a></li><li><a href="#security">Security</a></li><li><a href="#children">Children</a></li><li><a href="#changes">Policy changes</a></li><li><a href="#contact">Contact</a></li></ul></div>
+
+  <h2 id="information">1. Information PCFixia accesses and stores</h2>
+  <p>Depending on which features you use and which information your operating system makes available, PCFixia may access locally:</p>
+  <ul>
+    <li><strong>Device and system details:</strong> operating-system and platform information, system architecture, logical processor count, hardware component names/details and diagnostic status.</li>
+    <li><strong>Security and diagnostic status:</strong> information exposed by operating-system diagnostic and security interfaces, such as registered antivirus provider status, plus results of checks you choose to run.</li>
+    <li><strong>App preferences:</strong> settings such as language, appearance, monitoring preferences and local-AI setup choice.</li>
+    <li><strong>User-created content:</strong> AI prompts, generated tool proposals, code drafts, custom tool entries and shortcuts that you create or save.</li>
+    <li><strong>Local activity and error records:</strong> action history, AI activity history and local error logs. These records can include the action performed, result, timestamps, prompt or draft text, technical error details and file paths.</li>
+    <li><strong>Reports you request:</strong> diagnostic or hardware reports that you choose to generate and save. Reports may contain device details and should be reviewed before you share them.</li>
+  </ul>
+  <p>This information is used to provide the features you request, display diagnostic results, preserve your settings and saved work, and help you troubleshoot problems. Some details in a prompt, diagnostic result, file path or report could identify you or your device. Avoid entering passwords, license keys, financial information or other secrets into prompts or reports.</p>
+
+  <h2 id="local-ai">2. Local AI and model download</h2>
+  <p>PCFixia includes an optional local AI feature. On first setup in the published app, PCFixia asks for your permission before downloading the model file (approximately 18 GB) from the <a href="https://huggingface.co/ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF">ggml-org Qwen3-Coder model repository on Hugging Face</a>. The model is downloaded to your device and checked against a SHA-256 hash before use.</p>
+  <p>After the model is installed, AI prompts and inference are processed locally by the downloaded model. The reviewed PCFixia implementation does not send AI prompts, generated responses or diagnostic data to Hugging Face for inference, and does not use a PCFixia-operated cloud AI service.</p>
+  <p>When you download the model, Hugging Face and the network or content-delivery services used to provide the file may receive your IP address and ordinary request/connection metadata. Their handling of that information is governed by their own policies, including the <a href="https://huggingface.co/privacy">Hugging Face Privacy Policy</a>. Declining the model download leaves the other PCFixia features available.</p>
+
+  <h2 id="sharing">3. When information leaves your device</h2>
+  <ul>
+    <li><strong>Model download:</strong> your device contacts Hugging Face and related file-delivery infrastructure only when you approve and perform the model download. Those services receive standard network request information.</li>
+    <li><strong>External links:</strong> when you choose to open a manufacturer, vendor, documentation or other website from PCFixia, your browser connects to that third party. That website may receive network and browser information under its own privacy policy.</li>
+    <li><strong>Your sharing choices:</strong> if you copy, export, email, upload or otherwise share a report, prompt, draft, log or other content, the destination you choose will receive the information you send.</li>
+  </ul>
+  <p>Based on the PCFixia source reviewed for this policy, the app does not include intentional telemetry, advertising, analytics or automatic diagnostic/crash-report uploads to the developer. This statement does not cover data independently processed by Windows, the Microsoft Store, your operating system, your browser, or third-party websites and services.</p>
+
+  <h2 id="retention">4. Storage, retention and deletion</h2>
+  <p>PCFixia stores its settings, inventory snapshots, saved drafts, activity history, action history, custom tools and logs in the current user's local application-data area. On Windows, the main app-data folder is <code>%LOCALAPPDATA%\PCFixia</code>. The local AI model is also stored under the PCFixia app-data area.</p>
+  <p>PCFixia does not transmit this locally stored content to the developer. It remains on your device until you remove it. Some history can be cleared within the app. To remove the remaining PCFixia local data manually on Windows, close PCFixia and delete the <code>%LOCALAPPDATA%\PCFixia</code> folder. This also removes the downloaded local AI model, so it may need to be downloaded again if you use that feature. Back up any drafts or reports you want to keep before deleting the folder. On macOS and Linux, the app-data location is determined by the operating system.</p>
+
+  <h2 id="security">5. Security</h2>
+  <p>PCFixia relies on your operating system's local file and account protections. The app does not currently promise separate encryption for its local settings, histories, drafts, logs or reports. Protect your device account, backups and exported files. Review diagnostic reports and error logs for personal details before sharing them. The model's SHA-256 verification checks file integrity; it is not a substitute for publisher identity verification or a security certification.</p>
+
+  <h2 id="children">6. Children</h2>
+  <p>PCFixia is a general-purpose PC utility and is not designed to collect personal information from children. The app does not include child-directed accounts, profiles or social features.</p>
+
+  <h2 id="changes">7. Policy changes</h2>
+  <p>This policy may be updated when PCFixia's features, data handling or legal requirements change. The effective date above will be revised when a new version is published. Please review this page periodically.</p>
+
+  <h2 id="contact">8. Contact and privacy requests</h2>
+  <p>PCFixia is developed and maintained by Luis Velez. For privacy questions, requests about locally stored information, or other concerns, use the following public contact channel:</p>
+  <div class="placeholder"><strong>REPLACE BEFORE PUBLICATION:</strong> Add a monitored privacy/support email address or a public issue/contact URL here. Example format: <code>privacy@your-domain.example</code> (example only; not a real address).</div>
+  <p class="meta">This policy describes the reviewed PCFixia implementation. It should be rechecked whenever the app adds cloud services, telemetry, account features, report uploads or other network transmission. This template is not legal advice; the publisher remains responsible for ensuring the policy is accurate and complies with applicable law.</p>
+</main>
+<footer class="footer"><div class="wrap"><div class="links"><a href="index.html">Home</a><a href="support.html">Support</a></div><div>PCFixia · Developed by Luis Velez</div></div></footer>
+</body></html>
