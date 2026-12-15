@@ -2,9 +2,9 @@
 
 This folder contains a simple PCFixia product page, privacy policy and support page. It is a static site: no database, cookies, analytics script or website form is included.
 
-## Important: finish the contact placeholders first
+## Contact details
 
-Before publishing, open `privacy.html` and `support.html` and replace the highlighted contact placeholders with a real, monitored public email address or an actual public support/privacy-request URL. Do not publish the pages with the placeholder text. Do not use an email address or URL you do not control.
+The privacy and support pages use the public PCFixia contact address `anonymous18244false@gmail.com`. Before publishing, confirm that this mailbox is active, monitored, and that you control it.
 
 Review the privacy policy against the exact app build you submit. If PCFixia adds telemetry, cloud AI, accounts, crash uploads or other data-sharing features, update the policy before release. This template is not legal advice.
 
