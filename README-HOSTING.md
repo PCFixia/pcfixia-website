@@ -45,8 +45,8 @@ GitHub Pages is a public static website host. GitHub may process visitor IP addr
 
 ## Download section maintenance
 
-The homepage includes a Downloads section with inactive status labels for Windows and Linux. These are informational placeholders, not download links.
+The homepage links to `releases/latest/download/<file>`, which always serves the release marked **Latest** in this repository. Publishing a new release updates the downloads without editing `index.html`.
 
-- When the Microsoft Store listing is public and its product URL is confirmed, replace the Windows placeholder in `index.html` with a normal link to that exact Store listing.
-- Keep Linux marked as coming soon until Linux builds have been produced, installed and tested. Then replace the Linux placeholder with links to the actual published release assets and add installation instructions. Do not link to guessed filenames or unpublished packages.
-- If Linux packages are hosted on GitHub Releases, link directly to the corresponding release or verified assets.
+- Every release marked Latest must contain all five files with these exact names: `PCFixia-Windows-x64.exe`, `PCFixia-Linux-x86_64.AppImage`, `PCFixia-macOS-arm64.zip`, `PCFixia-macOS-x64.zip` and `SHA256SUMS-release.txt`. A missing file breaks its link.
+- Do not mark releases as pre-release if the website should serve them: GitHub never treats a pre-release as Latest.
+- When the Microsoft Store listing is public and its product URL is confirmed, add a link to that exact Store listing.
